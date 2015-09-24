@@ -22,4 +22,8 @@ A: This means nothing if you are accessing your own files, if not, be sure you a
 Q: The application is asking for my username.  
 A: This is normal. For most people, it should gather the info needed to access their personal remote folder, but for others, the application may run into the "TEMP problem", meaning the username the computer sees is temporary, and to find the correct remote files, it requires you to give it the username you login with.
 
-Q: 
+Q: The application doesn't work at home.  
+A: It's intended to be used at school, where it can access the local network.
+
+Q: I'm getting runtime errors.  
+A: These are interesting, if you encounter a problem like this, or one that we haven't addressed yet, it's fovorable to everyone to submit an issue to our [github page](https://github.com/djdarien/Quik-Backup/issues), where we will address them.
